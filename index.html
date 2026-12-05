@@ -3,23 +3,347 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shadomo — Move to Unlock Apps</title>
+<title>Shadomo — Move to Unlock Apps | Private Exercise & Calm App Blocker</title>
 <meta name="apple-itunes-app" content="app-id=6809812011">
-<meta name="description" content="Do the move, then scroll. 10 squats or a 20-second qigong hold opens your apps for 10 minutes. Pose detection stays on your iPhone.">
+<meta name="description" content="Stop doomscrolling with a 20-second move. Squats, office-friendly stretches, or a calm 11 PM Night Gate hold unlock your apps. 100% on-device Apple Vision pose tracking—no video saved, no account.">
 <link rel="canonical" href="https://shadomo.wgamecloud.com/">
-<style>:root{--bg:#0E1216;--ink:#EEF2F6;--ink2:#A9B4C0;--acc:#2A78D6;--ok:#35C48F}@media(prefers-color-scheme:light){:root{--bg:#F6F7F9;--ink:#0E1216;--ink2:#4B5563}}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,system-ui,sans-serif}main{max-width:640px;margin:0 auto;padding:56px 24px}h1{font-size:28px;letter-spacing:-.02em;margin:0 0 8px}h2{font-size:18px;margin:28px 0 8px}p,li{line-height:1.8;color:var(--ink2);font-size:16px}strong{color:var(--ink)}a{color:var(--acc)}.updated{font-size:13px;opacity:.6}nav{font-size:14px;margin-bottom:24px}nav a{margin-right:14px}
-body{display:flex;min-height:100vh;align-items:center;justify-content:center}main{text-align:center;max-width:560px}.mark{display:inline-flex;gap:6px;align-items:center;margin-bottom:24px}.bar{width:14px;height:34px;border-radius:7px;background:var(--acc)}.bar.ok{background:var(--ok);height:22px}h1{font-size:34px}footer{margin-top:36px;font-size:13px;opacity:.55}.store{display:inline-block;margin:20px 0 4px}.store img{height:54px;width:auto;display:block}.req{font-size:13px;opacity:.6;margin:0 0 20px}
-</style>
+<link rel="icon" type="image/png" href="./assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shadomo — Move First. Scroll After.">
+<meta property="og:description" content="Lock distracting apps until you finish a quick squat, desk stretch, or 11 PM slow hold. 100% on-device camera counting. Zero video saved.">
+<meta property="og:url" content="https://shadomo.wgamecloud.com/">
+<meta property="og:image" content="https://shadomo.wgamecloud.com/assets/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shadomo — Move First. Scroll After.">
+<meta name="twitter:description" content="Private on-device app blocker: squats by day, slow calming holds after 11 PM. No account, no video uploaded.">
+<meta name="twitter:image" content="https://shadomo.wgamecloud.com/assets/og-card.png">
+<link rel="stylesheet" href="./styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Shadomo: Move to Unlock Apps",
+  "operatingSystem": "iOS 17+",
+  "applicationCategory": "HealthApplication",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "On-device iPhone app blocker that requires a short physical movement (squats, jumping jacks, desk stretches, qigong hold, or tai chi opening) to unlock distracting apps for a chosen timer.",
+  "url": "https://shadomo.wgamecloud.com/",
+  "downloadUrl": "https://apps.apple.com/app/apple-store/id6809812011?pt=118287213&ct=web-home&mt=8"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Shadomo record or upload my camera video?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Never. Shadomo uses Apple Vision on your iPhone to read body-pose points in memory and discards every frame immediately. No video is saved or uploaded, and no account is required."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What makes Shadomo different from Pushscroll or Apple Screen Time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apple Screen Time is easy to bypass with one tap. Unlike workout-only blockers that require push-ups everywhere, Shadomo supports squats, jumping jacks, no-sweat stretches, qigong holds, tai chi, and a Night Gate after 11 PM that switches to calm slow moves."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I start using Shadomo for free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can protect one distracting app for free with customizable reps, unlock duration, Night Gate slow moves, and flexible streaks. Shadomo Pro unlocks unlimited apps and all movements with a 7-day free trial on the annual plan."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
+<header class="site-nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./">
+      <img src="./assets/icon.png" alt="Shadomo icon" width="34" height="34">
+      <span>Shadomo</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#modes">Day &amp; Night</a>
+      <a href="#compare">Compare</a>
+      <a href="#guides">Guides</a>
+      <a href="./support/">Support</a>
+      <a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6809812011?pt=118287213&ct=web-nav&mt=8">Download Free</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-<div class="mark"><span class="bar ok"></span><span class="bar"></span><span class="bar ok"></span></div>
-<h1>Shadomo</h1>
-<p>Do the move. Then scroll. Pick the apps you overuse; to open one, do 10 squats or hold a 20-second qigong pose in front of your camera. Pose detection runs on your iPhone. No video is stored or sent. No account, no ads.</p>
-<a class="store" href="https://apps.apple.com/us/app/id6809812011"><img src="./app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
-<p class="req">iPhone · iOS 17 or later · Free to start</p>
-<p><a href="./support/">Support</a> · <a href="./privacy/">Privacy Policy</a> · <a href="./terms/">Terms of Use</a></p>
-<footer>© 2026 Shadomo · Not medical advice. Shadomo is a habit tool, not a fitness or health assessment.</footer>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">iPhone App Blocker · 100% On-Device</span>
+        <h1>Stop Doomscrolling.<br><span class="grad-text">Move First.</span></h1>
+        <p class="hero-sub">
+          Apple’s Screen Time takes one tap to ignore. Shadomo locks the apps you open on autopilot until you do a quick move in front of your camera—10 squats by day, or a calm 30-second stretch after 11 PM.
+        </p>
+        <div class="cta-row">
+          <a class="store-btn" href="https://apps.apple.com/app/apple-store/id6809812011?pt=118287213&ct=web-hero&mt=8">
+            <img src="./app-store-badge.svg" alt="Download Shadomo on the App Store" width="162" height="54">
+          </a>
+          <a class="ghost-btn" href="#calculator">Calculate your scroll cost</a>
+        </div>
+        <div class="trust-strip">
+          <span><i class="trust-dot"></i>Zero video saved or uploaded</span>
+          <span><i class="trust-dot"></i>No account · No ads</span>
+          <span><i class="trust-dot"></i>iOS 17+ · Free to start</span>
+        </div>
+      </div>
+
+      <div class="phone-trio" aria-label="Shadomo app preview">
+        <div class="shot-card"><img src="./assets/shot-gate.png" alt="Shadomo app blocking screen"></div>
+        <div class="shot-card"><img src="./assets/shot-squat.png" alt="On-device camera counting squats with glowing pose overlay"></div>
+        <div class="shot-card"><img src="./assets/shot-night.png" alt="Night gate slow qigong hold after 11 PM"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calculator">
+    <div class="wrap">
+      <div class="calc-box">
+        <div>
+          <span class="tag ok">REALITY CHECK</span>
+          <h2 style="margin:0 0 8px;font-size:30px;letter-spacing:-0.025em">Turn reflex scrolling into daily momentum</h2>
+          <p style="margin:0 0 18px;color:var(--ink2)">Slide to your average daily time on TikTok, Instagram, or Shorts:</p>
+          <label for="hrs" style="font-weight:700;font-size:18px">Daily scrolling: <span id="hrs-val" style="color:var(--ok)">3.0</span> hours / day</label>
+          <input id="hrs" class="calc-slider" type="range" min="0.5" max="8" step="0.5" value="3">
+          <p style="font-size:13px;color:var(--ink2);margin:6px 0 0">Based on 10 reps (or 20s stretch) per 10-minute unlock window, cutting half of impulsive opens.</p>
+        </div>
+        <div class="calc-stats">
+          <div class="stat-pill">
+            <div class="stat-num warn" id="days-lost">46 days</div>
+            <div class="stat-lbl">Full 24-hour days spent scrolling per year</div>
+          </div>
+          <div class="stat-pill">
+            <div class="stat-num" id="reps-year">32,850</div>
+            <div class="stat-lbl">Potential reps or stretch breaks per year</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How it works</span>
+        <h2>A 20-second speed bump that turns reflexes into choices</h2>
+        <p>Hard blocks make you delete the blocker. Soft reminders get dismissed. A small physical cost works because your body breaks the autopilot loop.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag">STEP 01</span>
+          <h3>Pick the apps that steal your time</h3>
+          <p>Uses Apple’s native Screen Time API. Choose one app free or unlimited with Pro. Shadomo never sees your usage history.</p>
+        </div>
+        <div class="card highlight">
+          <span class="tag ok">STEP 02</span>
+          <h3>Do a real move—no cheating</h3>
+          <p>On-device Apple Vision counts squats, jumping jacks, office-friendly holds, or tai chi. Half-reps don’t count, with spoken cues from 2 m away.</p>
+        </div>
+        <div class="card">
+          <span class="tag">STEP 03</span>
+          <h3>Earn 5–60 min, then auto-relock</h3>
+          <p>Set your own reps and unlock window. When the timer runs out, the gate closes automatically. On iOS 26.5+, launch straight from the block screen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Built for real life</span>
+        <h2>Activate during the day. Slow down at night.</h2>
+        <p>Not every moment is a gym. Shadomo adapts to your bedroom at 1 AM and your desk at 2 PM.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card highlight">
+          <span class="tag ok">DAYTIME ACTIVATION</span>
+          <h3>Squats, Jumping Jacks &amp; Custom Targets</h3>
+          <p>Start tiny (even 3 squats for 5 minutes) or turn on optional daily escalation so each extra scroll session costs more. Flexible streaks forgive one missed day per week.</p>
+        </div>
+        <div class="card highlight">
+          <span class="tag amber">NIGHT GATE · 11 PM – 6 AM</span>
+          <h3>Stop 1 AM Doomscrolling Without Adrenaline</h3>
+          <p>Doing intense workouts at midnight wakes you up. After 11 PM, Night Gate disables fast moves—only a calm 30-second Lift the Sky qigong hold opens apps, or keeps them locked until morning.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Honest comparison</span>
+        <h2>Why people switch to Shadomo</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Apple Screen Time</th>
+              <th>Workout-Only Blockers</th>
+              <th>Shadomo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Bypass difficulty</td>
+              <td>1 tap (“Ignore Limit”)</td>
+              <td>High (requires exercise)</td>
+              <td class="sh">High + honest depth check</td>
+            </tr>
+            <tr>
+              <td>No-sweat / calm moves</td>
+              <td>None</td>
+              <td>Usually push-ups only</td>
+              <td class="sh">Qigong hold, Tai Chi &amp; stretches</td>
+            </tr>
+            <tr>
+              <td>Late-night sleep protection</td>
+              <td>Downtime (1-tap bypass)</td>
+              <td>Intense workouts at 1 AM</td>
+              <td class="sh">Night Gate: calm slow holds only</td>
+            </tr>
+            <tr>
+              <td>Privacy &amp; sign-in</td>
+              <td>Built-in</td>
+              <td>Often requires account/cloud</td>
+              <td class="sh">100% on-device · Zero account</td>
+            </tr>
+            <tr>
+              <td>Free tier</td>
+              <td>Free</td>
+              <td>Often hard paywall</td>
+              <td class="sh">Free for 1 app + custom targets</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guides &amp; comparisons</span>
+        <h2>Practical reads on breaking the scroll loop</h2>
+      </div>
+      <div class="grid-3">
+        <a class="guide-link" href="./guides/pushscroll-alternatives/">
+          <div class="card">
+            <span class="tag ok">COMPARISON</span>
+            <h3>Best Pushscroll Alternatives (No-Sweat &amp; Private)</h3>
+            <p>Want physical friction without doing push-ups in an office or creating an account? Compare your iOS options.</p>
+          </div>
+        </a>
+        <a class="guide-link" href="./guides/stop-1am-doomscrolling/">
+          <div class="card">
+            <span class="tag amber">NIGHT ROUTINE</span>
+            <h3>How to Stop 1 AM Doomscrolling Without Deleting Apps</h3>
+            <p>Why willpower fails at midnight—and how a 30-second slow hold resets your nervous system back to sleep.</p>
+          </div>
+        </a>
+        <a class="guide-link" href="./guides/adhd-physical-friction-screen-time/">
+          <div class="card">
+            <span class="tag">FOCUS</span>
+            <h3>Physical Friction for ADHD &amp; Autopilot App Opens</h3>
+            <p>When timers become invisible, a short embodied pause creates the transition your brain actually notices.</p>
+          </div>
+        </a>
+        <a class="guide-link" href="./guides/desk-friendly-screen-time-breaks/">
+          <div class="card">
+            <span class="tag ok">OFFICE &amp; STUDY</span>
+            <h3>Desk-Friendly Screen Time Breaks You Can Do Anywhere</h3>
+            <p>How to trade mindless feed refreshes for 20-second standing or upper-body movement breaks.</p>
+          </div>
+        </a>
+        <a class="guide-link" href="./guides/exercise-app-blockers-compared/">
+          <div class="card">
+            <span class="tag">BUYER GUIDE</span>
+            <h3>Exercise App Blockers Compared (2026 iOS Guide)</h3>
+            <p>Camera pose counting vs. step trackers vs. breath delays—which friction method sticks past week two.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="narrow">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Common questions</h2>
+      </div>
+      <details open>
+        <summary>Does Shadomo record or upload any video from my camera?</summary>
+        <p>No. Pose detection runs 100% on your iPhone using Apple Vision. Frames are processed in memory and immediately discarded. Nothing is saved to your Photos or sent to any server.</p>
+      </details>
+      <details>
+        <summary>What if I am in a dark room or cannot fit my full body in frame?</summary>
+        <p>Shadomo automatically adapts when your ankles are out of frame, lets you switch to the wider rear camera, and offers a non-punitive recovery option if lighting prevents tracking—without making your next target harder.</p>
+      </details>
+      <details>
+        <summary>How much does Shadomo cost?</summary>
+        <p>Free forever for 1 protected app, squats &amp; jumping jacks, custom reps/timers, Night Gate slow moves, streaks, and share cards. Shadomo Pro ($29.99/year with a 7-day free trial, or $4.99/month) unlocks unlimited apps, all daytime moves, daily move, and lifetime records.</p>
+      </details>
+      <details>
+        <summary>Does Shadomo require an account or login?</summary>
+        <p>No sign-up, no email, no tracking SDKs, and no ads. All records live locally on your iPhone and can be deleted in one tap.</p>
+      </details>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <div class="brand">
+        <img src="./assets/icon.png" alt="" width="28" height="28">
+        <span>Shadomo</span>
+      </div>
+      <div class="foot-links">
+        <a href="https://apps.apple.com/app/apple-store/id6809812011?pt=118287213&ct=web-footer&mt=8">App Store</a>
+        <a href="./support/">Support</a>
+        <a href="./privacy/">Privacy Policy</a>
+        <a href="./terms/">Terms of Use</a>
+      </div>
+    </div>
+    <p class="disclaimer">© 2026 Shadomo · Not medical advice. Shadomo is a habit tool, not a fitness or health assessment. Requires iPhone with iOS 17 or later.</p>
+  </div>
+</footer>
+
+<script>
+  const slider = document.getElementById('hrs');
+  const hrsVal = document.getElementById('hrs-val');
+  const daysLost = document.getElementById('days-lost');
+  const repsYear = document.getElementById('reps-year');
+  function updateCalc() {
+    const h = parseFloat(slider.value);
+    hrsVal.textContent = h.toFixed(1);
+    const days = Math.round((h * 365) / 24);
+    const reps = Math.round(h * 3 * 10 * 365); // 假设每小时约 3 次有效动作解锁 × 10 次
+    daysLost.textContent = `${days} days`;
+    repsYear.textContent = reps.toLocaleString('en-US');
+  }
+  slider.addEventListener('input', updateCalc);
+  updateCalc();
+</script>
 </body>
 </html>
